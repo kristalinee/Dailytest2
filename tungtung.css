@@ -1,0 +1,14 @@
+.h1{ 
+ text-align: center;
+ color: white;
+ }
+
+ .body{
+    background-color: darkslateblue;
+ }
+
+ .pre{
+    font-family:  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: greenyellow;
+ }
